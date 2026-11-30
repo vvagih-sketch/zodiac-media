@@ -177,7 +177,7 @@ def already_posted(item, ig):
 def load():
     if not os.path.exists(SCHEDULE):
         return []
-    with open(SCHEDULE, encoding="utf-8") as f:
+    with open(SCHEDULE, encoding="utf-8-sig") as f:
         return json.load(f)
 
 
