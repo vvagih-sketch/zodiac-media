@@ -1,7 +1,6 @@
-﻿__pycache__/
-*.pyc
+*.mp3
+audio/
+fonts/
 output/
+__pycache__/
 history.db
-*.bsp
-*.ttf
-*.otf
