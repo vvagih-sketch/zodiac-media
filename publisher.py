@@ -139,10 +139,22 @@ def publish_item(item, ig):
     urls = [base_url() + urllib.parse.quote(p) for p in item["images"]]
     for u in urls:
         if not url_ok(u):
-            raise NotReady(f"image not reachable yet: {u}")
+            raise NotReady(f"media not reachable yet: {u}")
+            
     if item["type"] == "image":
         c = api("POST", f"{ig}/media", {"image_url": urls[0], "caption": item["caption"]})["id"]
         wait_finished(c)
+        
+    elif item["type"] == "reels":
+        # Reels require a video URL, media_type=REELS, and a longer processing timeout
+        c = api("POST", f"{ig}/media", {
+            "media_type": "REELS",
+            "video_url": urls[0],
+            "caption": item["caption"],
+            "share_to_feed": "true"
+        })["id"]
+        wait_finished(c, 300) # 5 minutes for video processing
+        
     elif item["type"] == "carousel":
         if not 2 <= len(urls) <= 10:
             raise ApiError("a carousel needs 2 to 10 images")
@@ -152,8 +164,10 @@ def publish_item(item, ig):
         c = api("POST", f"{ig}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
                                          "caption": item["caption"]})["id"]
         wait_finished(c)
+        
     else:
         raise ApiError(f"unknown item type {item['type']}")
+        
     # publishing is the one step we never retry blindly (a retry could double-post)
     return api("POST", f"{ig}/media_publish", {"creation_id": c}, retries=0)["id"]
 
@@ -222,7 +236,7 @@ def run(args):
         return
     for item in todo:
         if args.dry_run:
-            print(f"[dry run] would post {item['id']}: {len(item['images'])} image(s), caption {item['caption'][:50]!r}...")
+            print(f"[dry run] would post {item['id']}: {len(item['images'])} media item(s), caption {item['caption'][:50]!r}...")
             continue
         print(f"Posting {item['id']} ...")
         item["updated_utc"] = now_utc().isoformat(timespec="seconds")
