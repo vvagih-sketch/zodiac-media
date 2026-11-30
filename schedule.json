@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "2026-12-01-carousel",
     "type": "carousel",
@@ -14,8 +14,10 @@
       "media/2026-12-01/carousel_07_cta.jpg"
     ],
     "caption": "Your daily horoscope for Tuesday, December 1 âœ¨\nMoon in Virgo Â· Last Quarter\n\nSwipe to find your sign, then comment it for a personal reading ðŸ’¬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-11-30T13:45:56+00:00",
+    "published_id": "18023692205950426"
   }
 ]
