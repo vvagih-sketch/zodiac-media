@@ -58,10 +58,10 @@ def api(method, path, params=None):
         with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method), timeout=30) as r:
             return json.loads(r.read())
     except urllib.error.HTTPError as e:
-        print(f"API Error ({e.code}): {e.read().decode('utf-8', 'replace')}")
+        print(f"❌ API Error ({e.code}): {e.read().decode('utf-8', 'replace')}")
         return {}
     except Exception as e:
-        print(f"Network Error: {e}")
+        print(f"❌ Network Error: {e}")
         return {}
 
 def load_replied():
@@ -75,16 +75,19 @@ def save_replied(replied):
         json.dump(replied, f, indent=2)
 
 def get_latest_media(ig_id):
-    r = api("GET", f"{ig_id}/media", {"fields": "id,timestamp", "limit": "1"})
+    r = api("GET", f"{ig_id}/media", {"fields": "id,timestamp,media_type", "limit": "1"})
     if r.get("data"):
         return r["data"][0]
     return None
 
 def get_reading_for_sign(sign, media_date):
-    # Load the readings JSON that was copied by prepare.py
-    json_path = os.path.join(HERE, "data", f"readings_{media_date}.json")
-    if not os.path.exists(json_path):
-        print(f"Missing readings data for {media_date}. Cannot reply.")
+    paths_to_try = [
+        os.path.join(HERE, "data", f"readings_{media_date}.json"),
+        os.path.join(HERE, "output", f"readings_{media_date}.json"),
+    ]
+    json_path = next((p for p in paths_to_try if os.path.exists(p)), None)
+    if not json_path:
+        print(f"❌ Missing readings data for {media_date}. Looked in: {paths_to_try}")
         return None
     
     with open(json_path, encoding="utf-8-sig") as f:
@@ -93,8 +96,6 @@ def get_reading_for_sign(sign, media_date):
     r = day_data["readings"].get(sign)
     if not r:
         return None
-    
-    # Return just the main reading text
     return r["reading"]
 
 def main():
@@ -103,34 +104,43 @@ def main():
     media = get_latest_media(ig_id)
     
     if not media:
-        print("No media found.")
+        print("❌ No media found.")
         return
 
-    # Extract date (e.g., "2026-12-01") from the media timestamp
+    print(f"📸 Latest media ID: {media['id']}")
+    print(f"📸 Media type: {media.get('media_type', '?')}")
+    print(f"📸 Media timestamp: {media['timestamp']}")
+    
     media_date = media["timestamp"].split("T")[0]
-    print(f"Checking comments on latest media ({media_date})...")
+    print(f"📅 Media date: {media_date}")
+    print(f"💾 Already in replied cache: {len(replied)}")
 
-    comments = api("GET", f"{media['id']}/comments", {"fields": "id,text,username", "limit": "50"}).get("data", [])
+    print("🔍 Fetching comments...")
+    r = api("GET", f"{media['id']}/comments", {"fields": "id,text,username,timestamp", "limit": "50"})
+    comments = r.get("data", [])
+    
+    print(f"📝 Found {len(comments)} comment(s).")
+    if comments:
+        print("   Sample comments:")
+        for c in comments[:5]:
+            print(f"     - @{c.get('username')}: {c.get('text')!r}")
+    else:
+        print("   (No comments returned by the API)")
     
     replies_sent = 0
-    for c in reversed(comments):  # Oldest first
+    for c in reversed(comments):
         if replies_sent >= MAX_REPLIES_PER_RUN:
-            print("Reached max replies for this run. Stopping.")
+            print("⏸️  Reached max replies for this run.")
             break
             
         cid = c["id"]
         if cid in replied:
+            print(f"⏭️  Skipping (already replied): {replied[cid]}")
             continue
             
         text = c.get("text", "").lower()
         username = c.get("username", "")
         
-        # Don't reply to ourselves
-        if username == ig_id:
-            replied[cid] = "self"
-            continue
-            
-        # Find a sign in the comment
         found_sign = None
         for word in re.findall(r"\b[a-z]+\b", text):
             if word in SIGNS:
@@ -143,27 +153,28 @@ def main():
                     break
                     
         if found_sign:
+            print(f"✅ Found sign '{found_sign}' in comment from @{username}")
             reading = get_reading_for_sign(found_sign, media_date)
             if reading:
-                # Pick a varied template based on comment length to keep it random
                 template = REPLY_TEMPLATES[len(text) % len(REPLY_TEMPLATES)]
                 reply_text = template.format(sign=found_sign, reading=reading)
                 
-                print(f"Replying to @{username} ({found_sign})...")
+                print(f"💬 Replying to @{username}...")
                 res = api("POST", f"{cid}/replies", {"message": reply_text})
                 if res.get("id"):
                     replied[cid] = "replied"
                     replies_sent += 1
+                    print(f"   ✓ Replied (id: {res['id']})")
                 else:
-                    print(f"  Failed to reply to {cid}")
+                    print(f"   ❌ Failed to reply")
             else:
-                print(f"Could not find reading for {found_sign} on {media_date}")
+                print(f"   ❌ Could not find reading for {found_sign} on {media_date}")
         else:
-            # Mark as ignored so we don't scan it again
+            print(f"⚪ No sign in comment from @{username}: {text[:50]!r}")
             replied[cid] = "no-sign"
 
     save_replied(replied)
-    print(f"Done. Sent {replies_sent} replies.")
+    print(f"\n✅ Done. Sent {replies_sent} replies.")
 
 if __name__ == "__main__":
     main()
