@@ -7,8 +7,10 @@ Processes recent posts including Reels, images, videos and carousels.
 import difflib
 import json
 import os
+import random
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -18,9 +20,14 @@ REPLIED_FILE = os.path.join(HERE, "replied_comments.json")
 GRAPH = os.environ.get("GRAPH_HOST", "https://graph.facebook.com").rstrip("/")
 VERSION = os.environ.get("GRAPH_VERSION", "v25.0")
 
-MAX_MEDIA_PER_RUN = 30
-MAX_REPLIES_PER_RUN = 10
+# Conservative limits help avoid repetitive, bulk-like activity.
+MAX_MEDIA_PER_RUN = 10
+MAX_REPLIES_PER_RUN = 3
 COMMENTS_PER_MEDIA = 50
+
+# Random pause between replies, in seconds.
+MIN_REPLY_DELAY_SECONDS = 45
+MAX_REPLY_DELAY_SECONDS = 120
 
 SIGNS = {
     "aries": "Aries", "♈": "Aries",
@@ -45,47 +52,73 @@ SIGN_ALIASES = {
     "ariese": "aries",
     "taurus": "taurus",
     "torus": "taurus",
-    "taurus": "taurus",
     "tauris": "taurus",
-    "taurus": "taurus",
-    "taurus": "taurus",
-    "taurus": "taurus",
     "gemini": "gemini",
     "gemine": "gemini",
     "gemeni": "gemini",
-    "cancer": "cancer",
     "cancer": "cancer",
     "leo": "leo",
     "lio": "leo",
     "leos": "leo",
     "virgo": "virgo",
-    "virgo": "virgo",
     "libra": "libra",
-    "libra": "libra",
-    "scorpio": "scorpio",
-    "scorpio": "scorpio",
     "scorpio": "scorpio",
     "sagittarius": "sagittarius",
     "sagitarious": "sagittarius",
-    "sagittarius": "sagittarius",
     "saggitarius": "sagittarius",
-    "capricorn": "capricorn",
     "capricorn": "capricorn",
     "aquarius": "aquarius",
     "aquarious": "aquarius",
-    "aquarius": "aquarius",
     "pisces": "pisces",
     "pices": "pisces",
     "piscies": "pisces",
-    "pisces": "pisces",
 }
 
-REPLY_TEMPLATES = [
-    "Here is your reading for {sign} today: {reading} ✨\n\nIf you would like a free daily reading for your sign, you can find the link in our bio. 🔮",
-    "The stars have a message for {sign}: {reading} 🔮\n\nIf you would like a free daily reading for your sign, you can find the link in our bio. ✨",
-    "For all the {sign}s out there: {reading} 🌙\n\nIf you would like a free daily reading for your sign, you can find the link in our bio. 💫",
-    "{sign}, the sky is saying this to you today: {reading} 💫\n\nIf you would like a free daily reading for your sign, you can find the link in our bio. ✨"
+READING_INTROS = [
+    "Here’s today’s {sign} reading:",
+    "A message for {sign} today:",
+    "{sign}, today’s energy points to:",
+    "For {sign}, the focus today is:",
+    "Today’s guidance for {sign}:",
+    "The theme for {sign} right now:",
+    "{sign}, here’s something to consider today:",
+    "Today’s reading for {sign}:",
 ]
+
+READING_CLOSERS = [
+    "",
+    "Hope this resonates.",
+    "Take what feels useful.",
+    "Wishing you a grounded day.",
+    "Something to reflect on today.",
+    "Keep this in mind as the day unfolds.",
+    "Trust your own judgment too.",
+    "Hope your day treats you well.",
+]
+
+# Mention the bio sparingly. Do not add it to every reply.
+BIO_MENTIONS = [
+    "You can find the daily reading link in our bio.",
+    "The link for daily readings is in our bio.",
+    "Daily readings are linked in our bio.",
+]
+
+
+def build_reply(sign, reading):
+    """Build a varied, useful reply without repeating the same promotion."""
+    intro = random.choice(READING_INTROS).format(sign=sign)
+    closer = random.choice(READING_CLOSERS)
+
+    reply = f"{intro}\n\n{reading}"
+
+    if closer:
+        reply += f"\n\n{closer}"
+
+    # Add a bio mention to only around 1 in 4 replies.
+    if random.random() < 0.25:
+        reply += f"\n\n{random.choice(BIO_MENTIONS)}"
+
+    return reply
 
 
 def need(name):
@@ -308,10 +341,17 @@ def main():
                 print(f"❌ Could not find reading for {found_sign} on {media_date}")
                 continue
 
-            template = REPLY_TEMPLATES[len(text) % len(REPLY_TEMPLATES)]
-            reply_text = template.format(sign=found_sign, reading=reading)
+            reply_text = build_reply(found_sign, reading)
 
             print(f"💬 Replying to @{username}...")
+
+            # Pause before replying to avoid a burst of automated activity.
+            delay = random.uniform(
+                MIN_REPLY_DELAY_SECONDS,
+                MAX_REPLY_DELAY_SECONDS,
+            )
+            print(f"⏳ Waiting {delay:.0f} seconds before replying...")
+            time.sleep(delay)
 
             response = api(
                 "POST",
