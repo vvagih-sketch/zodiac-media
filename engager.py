@@ -81,10 +81,10 @@ SIGN_ALIASES = {
 }
 
 REPLY_TEMPLATES = [
-    "Here is your reading for {sign} today: {reading} ✨",
-    "The stars have a message for {sign}: {reading} 🔮",
-    "For all the {sign}s out there: {reading} 🌙",
-    "{sign}, the sky is saying this to you today: {reading} 💫",
+    "Here is your reading for {sign} today: {reading} ✨\n\nIf you would like a free daily reading for your sign, you can find the link in our bio. 🔮",
+    "The stars have a message for {sign}: {reading} 🔮\n\nIf you would like a free daily reading for your sign, you can find the link in our bio. ✨",
+    "For all the {sign}s out there: {reading} 🌙\n\nIf you would like a free daily reading for your sign, you can find the link in our bio. 💫",
+    "{sign}, the sky is saying this to you today: {reading} 💫\n\nIf you would like a free daily reading for your sign, you can find the link in our bio. ✨"
 ]
 
 
