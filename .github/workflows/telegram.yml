@@ -1,0 +1,29 @@
+name: telegram
+on:
+  schedule:
+    - cron: "*/5 * * * *" # Runs every 5 minutes
+  workflow_dispatch:
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check Telegram
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+        run: python telegram_cloud.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "zodiac-bot"
+          git config user.email "zodiac-bot@users.noreply.github.com"
+          git add users.json telegram_state.json
+          git diff --staged --quiet || (git commit -m "update telegram users" && git pull --rebase && git push)
