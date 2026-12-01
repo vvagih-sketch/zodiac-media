@@ -84,87 +84,87 @@
   },
   "readings": {
     "Aries": {
-      "reading": "The calm Earth Moon invites you to ground your actions today, tapping into a sense of stability and discipline.",
-      "love": "Nurture your bond with a heartfelt conversation.",
-      "tip": "Create a serene corner for quiet reflection.",
+      "reading": "The calm Earth influence today grounds your energy, allowing you to focus on practical tasks with precision and discipline.",
+      "love": "Practice self-compassion and avoid taking minor setbacks personally.",
+      "tip": "Create a small, tidy space to enhance your concentration.",
       "attempts": 1,
       "fallback": false
     },
     "Taurus": {
-      "reading": "Venus and Mars form a harmonious union, inviting you to integrate your creative and disciplined sides. Use this balance to refine your projects.",
-      "love": "Nurture your bond with a thoughtful, creative project together.",
-      "tip": "Organize your creative tools for a productive session.",
+      "reading": "Venus's harmonious flow with Mercury today invites you to express your values clearly and creatively in your interactions.",
+      "love": "Be open to new connections and deeper conversations today.",
+      "tip": "Explore an art form that resonates with your sensibilities.",
       "attempts": 1,
       "fallback": false
     },
     "Gemini": {
-      "reading": "Mercury's drive and action form a dynamic tension, inviting you to balance your active spirit with thoughtful planning today.",
-      "love": "Engage in a meaningful dialogue to deepen your connections.",
-      "tip": "Plan a nature walk to connect with the outdoors.",
+      "reading": "Today, the dynamic tension between drive and innovation may leave you feeling restless. Embrace the challenge to push past any obstacles.",
+      "love": "Listen more, speak less, and let genuine connections unfold naturally.",
+      "tip": "Visit a local park and observe the natural world around you.",
       "attempts": 1,
       "fallback": false
     },
     "Cancer": {
-      "reading": "The calm Earth Moon invites you to anchor your emotions in practical actions today, grounding your energy in tangible tasks.",
-      "love": "Nurture your bond with a reflective conversation about shared dreams.",
-      "tip": "Create a serene corner for a moment of quiet contemplation.",
-      "attempts": 4,
+      "reading": "Today's earthy Moon energy grounds your emotions, making it easier to navigate your daily tasks with a clear mind.",
+      "love": "Be patient and understanding with your feelings; avoid overthinking.",
+      "tip": "Light a scented candle to soothe your senses and enhance focus.",
+      "attempts": 1,
       "fallback": false
     },
     "Leo": {
-      "reading": "The harmonious flow of your vitality invites you to complete a long-standing creative project today.",
-      "love": "Nurture your bond by sharing a meal with a close friend.",
-      "tip": "Set aside time for a personal reflection journal.",
-      "attempts": 1,
+      "reading": "Today's harmonious flow of vitality and discipline supports your creative endeavors, inviting you to channel your inner strength into tangible results.",
+      "love": "Express your generosity and empathy towards loved ones today.",
+      "tip": "Reflect on your achievements and write them down to boost your confidence.",
+      "attempts": 3,
       "fallback": false
     },
     "Virgo": {
-      "reading": "Today's dynamic interplay between your drive and innovation may lead to unexpected breakthroughs. Embrace the challenge and refine your ideas with precision.",
-      "love": "Deepen your bond by sharing your thoughts on a shared interest.",
-      "tip": "Organize your digital files for better clarity and efficiency.",
-      "attempts": 1,
+      "reading": "Mercury's sharp alignment today enhances your analytical skills, inviting you to tackle complex problems with clear precision.",
+      "love": "Be mindful of your emotional responses; give yourself space to reflect.",
+      "tip": "Organize your digital files to streamline your work process.",
+      "attempts": 2,
       "fallback": false
     },
     "Libra": {
-      "reading": "Today's calm Earth Moon encourages you to find stability in your day-to-day tasks, grounding your efforts for greater efficiency.",
-      "love": "Share a meaningful story with a loved one to strengthen your bond.",
-      "tip": "Set up a designated workspace for focused tasks.",
+      "reading": "The calm Earth influence today grounds your energy, allowing you to navigate daily tasks with a steady hand.",
+      "love": "Be patient and understanding in your interactions; avoid quick judgments.",
+      "tip": "Create a small, tranquil corner in your home to foster inner peace.",
       "attempts": 4,
       "fallback": false
     },
     "Scorpio": {
-      "reading": "Your intense focus and strategic thinking are at their peak today, making you an unstoppable force in your pursuits.",
-      "love": "Reveal your deeper feelings in a meaningful conversation with your partner.",
-      "tip": "Use a bullet journal to map out your goals and track your progress.",
-      "attempts": 3,
+      "reading": "Today, the calm Earth influence brings clarity and focus to your mental processes, inviting you to tackle deep, complex issues with determination.",
+      "love": "Maintain emotional composure in all interactions; your inner strength can inspire others.",
+      "tip": "Listen to calming music to enhance your concentration and creativity.",
+      "attempts": 4,
       "fallback": false
     },
     "Sagittarius": {
-      "reading": "Today's Jupiter-driven energy amplifies your quest for knowledge and adventure. Embrace new ideas and explore uncharted territories in your mind.",
-      "love": "Reflect on the essence of your relationships in a heartfelt journal entry.",
-      "tip": "Map out your daily hikes and adventures for the week ahead.",
+      "reading": "Today's dynamic tension between drive and innovation may ignite a new project or idea. Embrace the spark and explore its potential.",
+      "love": "Practice patience in relationships; sometimes the best connections unfold slowly.",
+      "tip": "Visit a nearby trail and immerse yourself in nature's beauty.",
       "attempts": 4,
       "fallback": false
     },
     "Capricorn": {
-      "reading": "Saturn's retrograde journey asks you to reflect on your career path. This may reveal overlooked strengths.",
-      "love": "Explore deeper connections through shared introspective conversations.",
-      "tip": "Spend time in nature to gain a new perspective on your goals.",
+      "reading": "Saturn's retrograde slows your ambitions, inviting introspection on past goals. Reflect on what truly matters to you.",
+      "love": "Manage your emotions with grace and openness to new connections.",
+      "tip": "Listen to soothing classical music to calm your mind.",
       "attempts": 4,
       "fallback": false
     },
     "Aquarius": {
-      "reading": "Uranus' retrograde phase invites you to revisit your inner workings. Reflect on your personal values and beliefs.",
-      "love": "Deepen connections by sharing your unique perspectives.",
-      "tip": "Write down your deepest thoughts in a private journal.",
-      "attempts": 2,
+      "reading": "Uranus's retrograde phase encourages you to re-examine old projects. Use this time to innovate and refine your ideas.",
+      "love": "Balance your time between work and play to maintain a healthy relationship.",
+      "tip": "Explore a new hobby to spark creative inspiration.",
+      "attempts": 4,
       "fallback": false
     },
     "Pisces": {
-      "reading": "Neptune's retrograde journey invites you to delve into your inner world, exploring the depths of your imagination and emotions.",
-      "love": "Reveal your deepest thoughts in a private journaling session with your partner.",
-      "tip": "Create a soothing playlist to enhance your creative flow.",
-      "attempts": 4,
+      "reading": "Neptune's retrograde invites you to explore the depths of your imagination and introspect. Use this phase to clarify your creative goals.",
+      "love": "Offer emotional support to a friend in need today.",
+      "tip": "Create a vision board to visualize your aspirations.",
+      "attempts": 3,
       "fallback": false
     }
   }
