@@ -20,7 +20,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_ID: ${{ secrets.IG_ID }}
-        run: python publisher.py --only 2026-12-01-reels
+        run: python publisher.py
       - name: Save state
         if: always()
         run: |
