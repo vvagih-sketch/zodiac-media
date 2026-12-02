@@ -84,9 +84,11 @@
       "media/2026-12-03/carousel/carousel_07_cta.jpg"
     ],
     "caption": "Your daily horoscope for Thursday, December 3 ✨\nMoon in Libra · Waning Crescent\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-02T23:25:07+00:00",
+    "published_id": "18027501572937635"
   },
   {
     "id": "2026-12-03-reels",
@@ -96,8 +98,10 @@
       "media/2026-12-03/reel/reel.mp4"
     ],
     "caption": "Capricorn, let's chat!\n\nCapricorn: your reading for today.\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"A Kind Of Hope\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #capricorn",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-02T23:26:04+00:00",
+    "published_id": "18122148569084509"
   }
 ]
