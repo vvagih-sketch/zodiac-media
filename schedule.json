@@ -107,7 +107,7 @@
   {
     "id": "2026-12-04-carousel",
     "type": "carousel",
-    "when_utc": "2026-12-03T21:15:00Z",
+    "when_utc": "2026-12-03T21:47:00Z",
     "images": [
       "media/2026-12-04/carousel/carousel_00_cover.jpg",
       "media/2026-12-04/carousel/carousel_01_aries_taurus.jpg",
@@ -126,11 +126,11 @@
   {
     "id": "2026-12-04-reels",
     "type": "reels",
-    "when_utc": "2026-12-03T21:15:00Z",
+    "when_utc": "2026-12-03T21:47:00Z",
     "images": [
       "media/2026-12-04/reel/reel.mp4"
     ],
-    "caption": "Which sign are you?\n\nSend this to the sign it describes.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"A Kind Of Hope\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #scorpio #libra",
+    "caption": "Which sign needs this today?\n\nSend this to the sign it describes.\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"A Kind Of Hope\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #scorpio #libra",
     "status": "approved",
     "attempts": 0,
     "last_error": ""
