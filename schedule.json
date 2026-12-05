@@ -142,7 +142,7 @@
   {
     "id": "2026-12-05-carousel",
     "type": "carousel",
-    "when_utc": "2026-12-04T00:00:00Z",
+    "when_utc": "2026-12-05T04:00:00Z",
     "images": [
       "media/2026-12-05/carousel/carousel_00_cover.jpg",
       "media/2026-12-05/carousel/carousel_01_aries_taurus.jpg",
@@ -156,18 +156,18 @@
     "caption": "Your daily horoscope for Saturday, December 5 \u2728\nMoon in Scorpio \u00b7 Waning Crescent\n\nSwipe to find your sign, then comment it for a personal reading \ud83d\udcac\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
     "status": "approved",
     "attempts": 0,
-    "last_error": "more than 12h late, not posted"
+    "last_error": ""
   },
   {
     "id": "2026-12-05-reels",
     "type": "reels",
-    "when_utc": "2026-12-04T00:00:00Z",
+    "when_utc": "2026-12-05T04:00:00Z",
     "images": [
       "media/2026-12-05/reel/reel.mp4"
     ],
     "caption": "Scorpio, are you listening?\n\nScorpio: your reading for today.\n\nWhich sign are you? Tell me below \u2728\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"In Dreams\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #scorpio",
     "status": "approved",
     "attempts": 0,
-    "last_error": "more than 12h late, not posted"
+    "last_error": ""
   }
 ]
