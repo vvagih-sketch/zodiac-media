@@ -142,7 +142,7 @@
   {
     "id": "2026-12-05-carousel",
     "type": "carousel",
-    "when_utc": "2026-12-05T04:00:00Z",
+    "when_utc": "2026-12-05T01:00:00Z",
     "images": [
       "media/2026-12-05/carousel/carousel_00_cover.jpg",
       "media/2026-12-05/carousel/carousel_01_aries_taurus.jpg",
@@ -161,7 +161,7 @@
   {
     "id": "2026-12-05-reels",
     "type": "reels",
-    "when_utc": "2026-12-05T04:00:00Z",
+    "when_utc": "2026-12-05T01:00:00Z",
     "images": [
       "media/2026-12-05/reel/reel.mp4"
     ],
