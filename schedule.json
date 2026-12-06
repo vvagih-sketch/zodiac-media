@@ -224,9 +224,11 @@
       "media/2026-12-07/carousel/carousel_07_cta.jpg"
     ],
     "caption": "Your daily horoscope for Monday, December 7 ✨\nMoon in Scorpio · New Moon\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-06T22:18:31+00:00",
+    "published_id": "18103228349108018"
   },
   {
     "id": "2026-12-07-reels",
@@ -236,8 +238,10 @@
       "media/2026-12-07/reel/reel.mp4"
     ],
     "caption": "Check out today's sky\n\nMoon in Scorpio - New Moon\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Titan\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-06T22:19:25+00:00",
+    "published_id": "18121902548604594"
   }
 ]
