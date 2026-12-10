@@ -19,6 +19,7 @@ Nothing here ever prints your token.
 import argparse
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
