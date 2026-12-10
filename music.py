@@ -13,6 +13,10 @@ TRACKS = os.path.join(HERE, "tracks.json")
 HISTORY = os.path.join(HERE, "output", "music_history.json")
 REQUIRED = ["id", "file", "title", "artist", "source_url", "license", "license_url", "segments"]
 
+FORMAT_MOOD = {"cosmic_weather": "calm", "moon_mood": "calm", "theme_forecast": "tender",
+               "top3": "uplifting", "spotlight": "uplifting", "send_friend": "uplifting",
+               "event_alert": "dramatic"}
+
 
 def load_tracks():
     with open(TRACKS, encoding="utf-8-sig") as f:
