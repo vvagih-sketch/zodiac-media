@@ -2,6 +2,7 @@
 prepare.py - copies a finished carousel or reel into your GitHub repo folder and schedules it.
 """
 import argparse
+import re
 import glob
 import json
 import os
@@ -59,7 +60,10 @@ def init(repo):
             f.write("[]\n")
     print("Repo prepared: publisher.py, schedule.json and .github/workflows/publish.yml are in place.")
 
-def prepare(day, repo, time_utc="00:00", approve=True, prune_days=14):
+def prepare(day, repo, time_utc
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(day)):
+        sys.exit(f"Error: Invalid date format '{day}'. Expected YYYY-MM-DD (e.g. 2026-12-11).")
+="00:00", approve=True, prune_days=14):
     src = os.path.join(HERE, "output", day)
     video = os.path.join(src, "reel.mp4")
     slides = sorted(glob.glob(os.path.join(src, "carousel_*.jpg")))
