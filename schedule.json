@@ -348,5 +348,36 @@
     "last_error": "",
     "updated_utc": "2026-12-10T06:03:25+00:00",
     "published_id": "18104701388401998"
+  },
+  {
+    "id": "2026-12-11-carousel",
+    "type": "carousel",
+    "when_utc": "2026-12-11T00:00:00Z",
+    "images": [
+      "media/2026-12-11/carousel/carousel_00_cover.jpg",
+      "media/2026-12-11/carousel/carousel_01_aries_taurus.jpg",
+      "media/2026-12-11/carousel/carousel_02_gemini_cancer.jpg",
+      "media/2026-12-11/carousel/carousel_03_leo_virgo.jpg",
+      "media/2026-12-11/carousel/carousel_04_libra_scorpio.jpg",
+      "media/2026-12-11/carousel/carousel_05_sagittarius_capricorn.jpg",
+      "media/2026-12-11/carousel/carousel_06_aquarius_pisces.jpg",
+      "media/2026-12-11/carousel/carousel_07_cta.jpg"
+    ],
+    "caption": "Your daily horoscope for Friday, December 11 ✨\nMoon in Capricorn · Waxing Crescent\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "2026-12-11-reels",
+    "type": "reels",
+    "when_utc": "2026-12-11T00:00:00Z",
+    "images": [
+      "media/2026-12-11/reel/reel.mp4"
+    ],
+    "caption": "Saturn turns direct today\n\nSaturn Turns Direct: what it means for you.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Escape\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #astrologyalert",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
   }
 ]
