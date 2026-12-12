@@ -399,9 +399,11 @@
       "media/2026-12-12/carousel/carousel_07_cta.jpg"
     ],
     "caption": "Your daily horoscope for Saturday, December 12 ✨\nMoon in Capricorn · Waxing Crescent\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-12T00:19:13+00:00",
+    "published_id": "17893080558688350"
   },
   {
     "id": "2026-12-12-reels",
@@ -411,8 +413,10 @@
       "media/2026-12-12/reel/reel.mp4"
     ],
     "caption": "Libra, curious about your day?\n\nLibra: your reading for today.\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"The Essence of Silence\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #libra",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-12T00:20:02+00:00",
+    "published_id": "18682990702006013"
   }
 ]
