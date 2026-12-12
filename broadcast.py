@@ -9,7 +9,7 @@ import urllib.parse
 import asyncio
 
 # --- PUT YOUR BOT TOKEN HERE ---
-BOT_TOKEN = os.environ.get("TG_BOT_TOKEN")
+BOT_TOKEN = (os.environ.get("TG_BOT_TOKEN") or "").strip()
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USERS_FILE = os.path.join(HERE, "users.json")

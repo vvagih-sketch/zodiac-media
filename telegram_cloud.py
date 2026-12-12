@@ -7,7 +7,7 @@ import sys
 import urllib.request
 import urllib.parse
 
-BOT_TOKEN = os.environ.get("TG_BOT_TOKEN")
+BOT_TOKEN = (os.environ.get("TG_BOT_TOKEN") or "").strip()
 if not BOT_TOKEN:
     sys.exit("Missing TG_BOT_TOKEN environment variable.")
 
