@@ -476,8 +476,9 @@
     ],
     "caption": "Your daily horoscope for Monday, December 14 ✨\nMoon in Aquarius · Waxing Crescent\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
     "status": "approved",
-    "attempts": 0,
-    "last_error": ""
+    "attempts": 1,
+    "last_error": "a carousel needs 2 to 10 images",
+    "updated_utc": "2026-12-13T21:22:20+00:00"
   },
   {
     "id": "2026-12-14-reels",
@@ -487,8 +488,10 @@
       "media/2026-12-14/reel/reel.mp4"
     ],
     "caption": "Your cosmic weather report\n\nMoon in Aquarius - Waxing Crescent\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Artemis\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-13T21:22:23+00:00",
+    "published_id": "18616124902067045"
   }
 ]
