@@ -60,10 +60,9 @@ def init(repo):
             f.write("[]\n")
     print("Repo prepared: publisher.py, schedule.json and .github/workflows/publish.yml are in place.")
 
-def prepare(day, repo, time_utc
+def prepare(day, repo, time_utc="00:00", approve=True, prune_days=14):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(day)):
         sys.exit(f"Error: Invalid date format '{day}'. Expected YYYY-MM-DD (e.g. 2026-12-11).")
-="00:00", approve=True, prune_days=14):
     src = os.path.join(HERE, "output", day)
     video = os.path.join(src, "reel.mp4")
     slides = sorted(glob.glob(os.path.join(src, "carousel_*.jpg")))
