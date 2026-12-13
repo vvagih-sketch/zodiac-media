@@ -455,32 +455,6 @@
     "published_id": "18347235382274420"
   },
   {
-    "id": "2026-12-14-carousel",
-    "type": "carousel",
-    "when_utc": "2026-12-13T00:00:00Z",
-    "images": [
-      "media/2026-12-14/carousel/carousel_00_cover.jpg",
-      "media/2026-12-14/carousel/carousel_01_aries.jpg",
-      "media/2026-12-14/carousel/carousel_02_taurus.jpg",
-      "media/2026-12-14/carousel/carousel_03_gemini.jpg",
-      "media/2026-12-14/carousel/carousel_04_cancer.jpg",
-      "media/2026-12-14/carousel/carousel_05_leo.jpg",
-      "media/2026-12-14/carousel/carousel_06_virgo.jpg",
-      "media/2026-12-14/carousel/carousel_07_libra.jpg",
-      "media/2026-12-14/carousel/carousel_08_scorpio.jpg",
-      "media/2026-12-14/carousel/carousel_09_sagittarius.jpg",
-      "media/2026-12-14/carousel/carousel_10_capricorn.jpg",
-      "media/2026-12-14/carousel/carousel_11_aquarius.jpg",
-      "media/2026-12-14/carousel/carousel_12_pisces.jpg",
-      "media/2026-12-14/carousel/carousel_13_cta.jpg"
-    ],
-    "caption": "Your daily horoscope for Monday, December 14 ✨\nMoon in Aquarius · Waxing Crescent\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
-    "attempts": 2,
-    "last_error": "a carousel needs 2 to 10 images",
-    "updated_utc": "2026-12-13T21:26:44+00:00"
-  },
-  {
     "id": "2026-12-14-reels",
     "type": "reels",
     "when_utc": "2026-12-13T00:00:00Z",
@@ -493,5 +467,35 @@
     "last_error": "",
     "updated_utc": "2026-12-13T21:22:23+00:00",
     "published_id": "18616124902067045"
+  },
+  {
+    "id": "2026-12-14-carousel",
+    "type": "carousel",
+    "when_utc": "2026-12-14T00:00:00Z",
+    "images": [
+      "media/2026-12-14/carousel/carousel_00_cover.jpg",
+      "media/2026-12-14/carousel/carousel_01_aries.jpg",
+      "media/2026-12-14/carousel/carousel_02_taurus.jpg",
+      "media/2026-12-14/carousel/carousel_03_gemini.jpg",
+      "media/2026-12-14/carousel/carousel_04_cancer.jpg",
+      "media/2026-12-14/carousel/carousel_05_leo.jpg",
+      "media/2026-12-14/carousel/carousel_05_leo_virgo.jpg",
+      "media/2026-12-14/carousel/carousel_06_libra_scorpio.jpg",
+      "media/2026-12-14/carousel/carousel_06_virgo.jpg",
+      "media/2026-12-14/carousel/carousel_07_libra.jpg",
+      "media/2026-12-14/carousel/carousel_07_sagittarius_capricorn.jpg",
+      "media/2026-12-14/carousel/carousel_08_aquarius_pisces.jpg",
+      "media/2026-12-14/carousel/carousel_08_scorpio.jpg",
+      "media/2026-12-14/carousel/carousel_09_cta.jpg",
+      "media/2026-12-14/carousel/carousel_09_sagittarius.jpg",
+      "media/2026-12-14/carousel/carousel_10_capricorn.jpg",
+      "media/2026-12-14/carousel/carousel_11_aquarius.jpg",
+      "media/2026-12-14/carousel/carousel_12_pisces.jpg",
+      "media/2026-12-14/carousel/carousel_13_cta.jpg"
+    ],
+    "caption": "Your daily horoscope for Monday, December 14 ✨\nMoon in Aquarius · Waxing Crescent\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
   }
 ]
