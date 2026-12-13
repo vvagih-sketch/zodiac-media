@@ -434,9 +434,11 @@
       "media/2026-12-13/carousel/carousel_07_cta.jpg"
     ],
     "caption": "Your daily horoscope for Sunday, December 13 ✨\nMoon in Aquarius · Waxing Crescent\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-13T00:07:02+00:00",
+    "published_id": "17993598555089390"
   },
   {
     "id": "2026-12-13-reels",
@@ -446,8 +448,10 @@
       "media/2026-12-13/reel/reel.mp4"
     ],
     "caption": "Jupiter turns retrograde today\n\nJupiter Retrograde: what it means for you.\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Last And First Light\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #astrologyalert",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-13T00:07:44+00:00",
+    "published_id": "18347235382274420"
   }
 ]
