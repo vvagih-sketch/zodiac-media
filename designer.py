@@ -509,16 +509,21 @@ def slide_group(day, idx, n, group):
     else:
         return slide_signs(day, idx, n, (group[0], group[1]))
 
+PAIRS = [
+    ("Aries", "Taurus"),
+    ("Gemini", "Cancer"),
+    ("Leo", "Virgo"),
+    ("Libra", "Scorpio"),
+    ("Sagittarius", "Capricorn"),
+    ("Aquarius", "Pisces")
+]
+
 def render_day(day, out_dir):
     os.makedirs(out_dir, exist_ok=True)
-    n = 1 + len(GROUPS) + 1
+    n = 1 + len(PAIRS) + 1
     jobs = [("cover", lambda: slide_cover(day, n))]
-    for i, group in enumerate(GROUPS):
-        def make_slide(g=group, idx_val=i + 1):
-            name_str = "_".join(g).lower()
-            return (name_str, lambda: slide_group(day, idx_val, n, g))
-        name_str, fn = make_slide()
-        jobs.append((name_str, fn))
+    for i, pair in enumerate(PAIRS):
+        jobs.append((f"{pair[0].lower()}_{pair[1].lower()}", lambda i=i, pair=pair: slide_signs(day, i + 1, n, pair)))
     jobs.append(("cta", lambda: slide_cta(day, n - 1, n)))
     paths = []
     for i, (name, make) in enumerate(jobs, 1):
@@ -535,26 +540,15 @@ def render_day(day, out_dir):
     print("  Saved caption.txt", flush=True)
     return paths
 
-
-def describe_fonts():
-    def name(f):
-        return os.path.basename(f.path)
-    print("Fonts in use:")
-    print("  headings :", name(head(40)))
-    print("  body     :", name(body(30, 500)))
-    print("  symbols  :", name(glyph_font(40)))
-    if "cinzel" not in name(head(40)).lower() or "montserrat" not in name(body(30, 500)).lower():
-        print("  (Cinzel and/or Montserrat not found: using fallback fonts. "
-              "Check the .ttf files are in this folder or in a 'fonts' subfolder.)")
-
-
 if __name__ == "__main__":
-    d0 = sys.argv[1] if len(sys.argv) > 1 else date.today().isoformat()
-    src = os.path.join(HERE, "output", f"readings_{d0}.json")
-    if not os.path.exists(src):
-        sys.exit(f"Missing {src}\nRun first:  python writer.py {d0}")
-    with open(src, encoding="utf-8-sig") as f:
-        day = json.load(f)
-    describe_fonts()
-    for p in render_day(day, os.path.join(HERE, "output", d0)):
-        print("saved", p)
+    d = sys.argv[1] if len(sys.argv) > 1 else "2026-12-14"
+    json_path = os.path.join(HERE, "output", d, f"readings_{d}.json")
+    if not os.path.exists(json_path):
+        json_path = os.path.join(HERE, "output", f"readings_{d}.json")
+    if not os.path.exists(json_path):
+        sys.exit(f"Error: {json_path} not found.")
+    with open(json_path, encoding="utf-8") as f:
+        day_data = json.load(f)
+    out_dir = os.path.join(HERE, "output", d)
+    render_day(day_data, out_dir)
+    print(f"Finished successfully. Output folder: {out_dir}")
