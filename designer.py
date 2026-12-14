@@ -267,21 +267,27 @@ def sign_glyph(img, cx, cy, sign, size=112):
     glow_text(img, (cx, cy + 2), GLYPH[sign], glyph_font(int(size * 0.5)), acc, acc, radius=10, anchor="mm")
 
 
-def pill(img, x, y, label, accent, right=False, size=19):
-    """Small rounded label on baseline y. x is the LEFT edge, or the RIGHT edge when right=True."""
+def text_w(font, text):
+    return font.getlength(ar(text)) if "ar" in globals() else font.getlength(text)
+
+def dt(d, xy, text, font, fill, anchor="lt", spacing=4):
+    x, y = xy
+    d.text((C2(x), C2(y)), text, font=font, fill=fill, anchor=anchor, spacing=C2(spacing))
+
+def pill(img, x, y, label, accent, right=False, size=18):
     d = ImageDraw.Draw(img)
     f = body(size, 700)
-    pad_x = int(size * 0.9)
-    w_ = sum(f.getlength(c) for c in label) + 3 * (len(label) - 1) + 2 * pad_x
+    w_ = text_w(f, label) + 36
     if right:
         x = x - w_
     ov = overlay(); od = ImageDraw.Draw(ov)
-    od.rounded_rectangle((x * 2, (y - size * 1.3) * 2, (x + w_) * 2, (y + size * 0.55) * 2), 40,
+    y0_val = min((y - size * 1.3), (y + size * 0.55))
+    y1_val = max((y - size * 1.3), (y + size * 0.55))
+    od.rounded_rectangle((x * 2, y0_val * 2, (x + w_) * 2, y1_val * 2), 32,
                          fill=accent + (40,), outline=accent + (170,), width=2)
     merge(img, ov)
-    tracked(d, x + pad_x, y - 1, label, f, accent, tracking=3)
+    dt(d, (x + w_ / 2, y - 1), label, f, accent, anchor="mm")
     return w_
-
 
 def sign_block(img, box, sign, r):
     """One sign fills the whole card: big glyph + name, then the reading, SELF and TIP in large type."""
