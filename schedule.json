@@ -486,7 +486,8 @@
     ],
     "caption": "Your daily horoscope for Monday, December 14 ✨\nMoon in Aquarius · Waxing Crescent\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
     "status": "approved",
-    "attempts": 0,
-    "last_error": ""
+    "attempts": 1,
+    "last_error": "a carousel needs 2 to 10 images",
+    "updated_utc": "2026-12-14T05:17:43+00:00"
   }
 ]
