@@ -1,4 +1,3 @@
-
 name: telegram
 
 on:
@@ -38,10 +37,5 @@ jobs:
         run: |
           git config user.name "zodiac-bot"
           git config user.email "zodiac-bot@users.noreply.github.com"
-
           git add users.json telegram_state.json
-
-          if ! git diff --cached --quiet; then
-            git commit -m "Update Telegram subscriber state"
-            git push
-          fi
+          git diff --staged --quiet || (git commit -m "Update Telegram subscriber state" && git pull --rebase && git push)

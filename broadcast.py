@@ -1,23 +1,26 @@
 """
-broadcast.py - Sends the daily reading to everyone in users.json.
+broadcast.py - Sends the daily reading to everyone in users.json for @AstroooReadings_bot.
 """
 import json
 import os
+import re
 import sys
 import urllib.request
 import urllib.parse
 import asyncio
 
-# --- PUT YOUR BOT TOKEN HERE ---
-BOT_TOKEN = (os.environ.get("TG_BOT_TOKEN") or "").strip()
+raw_tok = os.environ.get("TG_BOT_TOKEN") or ""
+BOT_TOKEN = re.sub(r"\s+", "", raw_tok)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 USERS_FILE = os.path.join(HERE, "users.json")
 
 async def send_daily_readings(day_str):
-    json_path = os.path.join(HERE, "output", f"readings_{day_str}.json")
+    json_path = os.path.join(HERE, "data", f"readings_{day_str}.json")
     if not os.path.exists(json_path):
-        print(f"Missing {json_path}. Run writer.py first.")
+        json_path = os.path.join(HERE, "output", f"readings_{day_str}.json")
+    if not os.path.exists(json_path):
+        print(f"Missing readings for {day_str}.")
         return
 
     with open(json_path, encoding="utf-8-sig") as f:

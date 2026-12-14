@@ -1,13 +1,15 @@
 """
-telegram_cloud.py - Checks for Telegram messages via GitHub Actions.
+telegram_cloud.py - Checks for Telegram messages via GitHub Actions for @AstroooReadings_bot.
 """
 import json
 import os
+import re
 import sys
 import urllib.request
 import urllib.parse
 
-BOT_TOKEN = (os.environ.get("TG_BOT_TOKEN") or "").strip()
+raw_tok = os.environ.get("TG_BOT_TOKEN") or ""
+BOT_TOKEN = re.sub(r"\s+", "", raw_tok)
 if not BOT_TOKEN:
     sys.exit("Missing TG_BOT_TOKEN environment variable.")
 
