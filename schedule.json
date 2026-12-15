@@ -508,9 +508,11 @@
       "media/2026-12-15/carousel/carousel_09_cta.jpg"
     ],
     "caption": "Your daily horoscope for Tuesday, December 15 ✨\nMoon in Pisces · First Quarter\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-15T05:23:34+00:00",
+    "published_id": "18014879570776675"
   },
   {
     "id": "2026-12-15-reels",
@@ -520,8 +522,10 @@
       "media/2026-12-15/reel/reel.mp4"
     ],
     "caption": "3 signs where the Moon shines today\n\nThe Moon favors the water signs today: Cancer, Scorpio, Pisces.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Bring Me The Sky\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #cancer #scorpio",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-15T05:24:32+00:00",
+    "published_id": "17923170930534583"
   }
 ]
