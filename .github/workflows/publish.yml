@@ -21,6 +21,11 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_ID: ${{ secrets.IG_ID }}
         run: python publisher.py
+      - name: Broadcast to Telegram subscribers
+        if: always()
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+        run: python broadcast.py
       - name: Save state
         if: always()
         run: |
