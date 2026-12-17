@@ -583,8 +583,9 @@
     ],
     "caption": "Your daily horoscope for Thursday, December 17 ✨\nMoon in Pisces · First Quarter\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
     "status": "approved",
-    "attempts": 0,
-    "last_error": ""
+    "attempts": 1,
+    "last_error": "HTTP 400: Only photo or video can be accepted as media type. (code 9004, subcode 2207052)",
+    "updated_utc": "2026-12-17T00:11:20+00:00"
   },
   {
     "id": "2026-12-17-reels",
@@ -594,8 +595,10 @@
       "media/2026-12-17/reel/reel.mp4"
     ],
     "caption": "Scorpio, what's up?\n\nScorpio: your reading for today.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Beyond These Walls\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #scorpio",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-17T00:11:32+00:00",
+    "published_id": "18127191692470326"
   }
 ]
