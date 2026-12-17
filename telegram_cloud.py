@@ -1,5 +1,5 @@
 """
-telegram_cloud.py - Checks for Telegram messages via GitHub Actions for @AstroooReadings_bot.
+telegram_cloud.py - Checks for Telegram messages via GitHub Actions for @AstroooReadings_EN_bot.
 """
 import json
 import os

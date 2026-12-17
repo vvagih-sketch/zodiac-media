@@ -1,5 +1,5 @@
 """
-broadcast.py (English) - Sends the daily reading once per day to subscribers in users.json for @AstroooReadings_bot.
+broadcast.py (English) - Sends the daily reading once per day to subscribers in users.json for @AstroooReadings_EN_bot.
 """
 import json
 import os
