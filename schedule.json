@@ -164,9 +164,11 @@
       "media/2026-12-19/carousel/carousel_09_cta.jpg"
     ],
     "caption": "Your daily horoscope for Saturday, December 19 ✨\nMoon in Aries · Waxing Gibbous\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-19T01:17:42+00:00",
+    "published_id": "17976705015223668"
   },
   {
     "id": "2026-12-19-reels",
@@ -176,8 +178,10 @@
       "media/2026-12-19/reel/reel.mp4"
     ],
     "caption": "Virgo, are you ready?\n\nVirgo: your reading for today.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Titan\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #virgo",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-19T01:18:41+00:00",
+    "published_id": "17922368406508252"
   }
 ]
