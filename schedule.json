@@ -224,7 +224,7 @@
   {
     "id": "2026-12-21-carousel",
     "type": "carousel",
-    "when_utc": "2026-12-21T00:00:00Z",
+    "when_utc": "2026-12-20T00:00:00Z",
     "images": [
       "media/2026-12-21/carousel/carousel_00_cover.jpg",
       "media/2026-12-21/carousel/carousel_01_aries.jpg",
@@ -245,7 +245,7 @@
   {
     "id": "2026-12-21-reels",
     "type": "reels",
-    "when_utc": "2026-12-21T00:00:00Z",
+    "when_utc": "2026-12-20T00:00:00Z",
     "images": [
       "media/2026-12-21/reel/reel.mp4"
     ],
