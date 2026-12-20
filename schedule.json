@@ -238,9 +238,11 @@
       "media/2026-12-21/carousel/carousel_09_cta.jpg"
     ],
     "caption": "Your daily horoscope for Monday, December 21 ✨\nMoon in Taurus · Waxing Gibbous\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-20T23:55:15+00:00",
+    "published_id": "18077285267610247"
   },
   {
     "id": "2026-12-21-reels",
@@ -250,8 +252,10 @@
       "media/2026-12-21/reel/reel.mp4"
     ],
     "caption": "Take a look at today's sky\n\nMoon in Taurus - Waxing Gibbous\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Artemis\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-20T23:56:20+00:00",
+    "published_id": "18158575813532835"
   }
 ]
