@@ -208,20 +208,6 @@
     "published_id": "18182527390452277"
   },
   {
-    "id": "2026-12-20-reels",
-    "type": "reels",
-    "when_utc": "2026-12-20T00:00:00Z",
-    "images": [
-      "media/2026-12-20/reel/reel.mp4"
-    ],
-    "caption": "Curious about today's sky?\n\nMoon in Taurus - Waxing Gibbous\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Last And First Light\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels",
-    "status": "published",
-    "attempts": 0,
-    "last_error": "",
-    "updated_utc": "2026-12-20T00:27:53+00:00",
-    "published_id": "17906860038610649"
-  },
-  {
     "id": "2026-12-21-carousel",
     "type": "carousel",
     "when_utc": "2026-12-20T00:00:00Z",
@@ -245,6 +231,20 @@
     "published_id": "18077285267610247"
   },
   {
+    "id": "2026-12-20-reels",
+    "type": "reels",
+    "when_utc": "2026-12-20T00:00:00Z",
+    "images": [
+      "media/2026-12-20/reel/reel.mp4"
+    ],
+    "caption": "Curious about today's sky?\n\nMoon in Taurus - Waxing Gibbous\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Last And First Light\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels",
+    "status": "published",
+    "attempts": 0,
+    "last_error": "",
+    "updated_utc": "2026-12-20T00:27:53+00:00",
+    "published_id": "17906860038610649"
+  },
+  {
     "id": "2026-12-21-reels",
     "type": "reels",
     "when_utc": "2026-12-20T00:00:00Z",
@@ -257,5 +257,38 @@
     "last_error": "",
     "updated_utc": "2026-12-20T23:56:20+00:00",
     "published_id": "18158575813532835"
+  },
+  {
+    "id": "2026-12-22-carousel",
+    "type": "carousel",
+    "when_utc": "2026-12-22T00:00:00Z",
+    "images": [
+      "media/2026-12-22/carousel/carousel_00_cover.jpg",
+      "media/2026-12-22/carousel/carousel_01_aries.jpg",
+      "media/2026-12-22/carousel/carousel_02_taurus.jpg",
+      "media/2026-12-22/carousel/carousel_03_gemini.jpg",
+      "media/2026-12-22/carousel/carousel_04_cancer.jpg",
+      "media/2026-12-22/carousel/carousel_05_leo_virgo.jpg",
+      "media/2026-12-22/carousel/carousel_06_libra_scorpio.jpg",
+      "media/2026-12-22/carousel/carousel_07_sagittarius_capricorn.jpg",
+      "media/2026-12-22/carousel/carousel_08_aquarius_pisces.jpg",
+      "media/2026-12-22/carousel/carousel_09_cta.jpg"
+    ],
+    "caption": "Your daily horoscope for Tuesday, December 22 ✨\nMoon in Gemini · Full Moon\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "2026-12-22-reels",
+    "type": "reels",
+    "when_utc": "2026-12-22T00:00:00Z",
+    "images": [
+      "media/2026-12-22/reel/reel.mp4"
+    ],
+    "caption": "Capricorn season starts today\n\nCapricorn Season: what it means for you.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Passage of Time\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #astrologyalert",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
   }
 ]
