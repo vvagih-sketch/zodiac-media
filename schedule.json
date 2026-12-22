@@ -275,9 +275,11 @@
       "media/2026-12-22/carousel/carousel_09_cta.jpg"
     ],
     "caption": "Your daily horoscope for Tuesday, December 22 ✨\nMoon in Gemini · Full Moon\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-22T00:53:31+00:00",
+    "published_id": "18107450219457152"
   },
   {
     "id": "2026-12-22-reels",
@@ -287,8 +289,10 @@
       "media/2026-12-22/reel/reel.mp4"
     ],
     "caption": "Capricorn season starts today\n\nCapricorn Season: what it means for you.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Passage of Time\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #astrologyalert",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-22T00:54:31+00:00",
+    "published_id": "17876931552644097"
   }
 ]
