@@ -349,9 +349,11 @@
       "media/2026-12-24/carousel/carousel_09_cta.jpg"
     ],
     "caption": "Your daily horoscope for Thursday, December 24 ✨\nMoon in Cancer · Full Moon\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-24T01:18:12+00:00",
+    "published_id": "18142024339736942"
   },
   {
     "id": "2026-12-24-reels",
@@ -361,8 +363,10 @@
       "media/2026-12-24/reel/reel.mp4"
     ],
     "caption": "Full Moon tonight: let it go\n\nFull Moon: what it means for you.\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Bring Me The Sky\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #astrologyalert",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2026-12-24T01:19:01+00:00",
+    "published_id": "17906814921454618"
   }
 ]
