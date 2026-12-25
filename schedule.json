@@ -368,5 +368,38 @@
     "last_error": "",
     "updated_utc": "2026-12-24T01:19:01+00:00",
     "published_id": "17906814921454618"
+  },
+  {
+    "id": "2026-12-25-carousel",
+    "type": "carousel",
+    "when_utc": "2026-12-25T00:00:00Z",
+    "images": [
+      "media/2026-12-25/carousel/carousel_00_cover.jpg",
+      "media/2026-12-25/carousel/carousel_01_aries.jpg",
+      "media/2026-12-25/carousel/carousel_02_taurus.jpg",
+      "media/2026-12-25/carousel/carousel_03_gemini.jpg",
+      "media/2026-12-25/carousel/carousel_04_cancer.jpg",
+      "media/2026-12-25/carousel/carousel_05_leo_virgo.jpg",
+      "media/2026-12-25/carousel/carousel_06_libra_scorpio.jpg",
+      "media/2026-12-25/carousel/carousel_07_sagittarius_capricorn.jpg",
+      "media/2026-12-25/carousel/carousel_08_aquarius_pisces.jpg",
+      "media/2026-12-25/carousel/carousel_09_cta.jpg"
+    ],
+    "caption": "Your daily horoscope for Friday, December 25 ✨\nMoon in Cancer · Full Moon\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "2026-12-25-reels",
+    "type": "reels",
+    "when_utc": "2026-12-25T00:00:00Z",
+    "images": [
+      "media/2026-12-25/reel/reel.mp4"
+    ],
+    "caption": "Which sign is your friend?\n\nSend this to the sign it describes.\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Horizons\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #libra #virgo",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
   }
 ]
