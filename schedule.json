@@ -423,11 +423,12 @@
       "media/2026-12-26/carousel/carousel_09_cta.jpg"
     ],
     "caption": "Your daily horoscope for Saturday, December 26 ✨\nMoon in Leo · Waning Gibbous\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": "",
-    "updated_utc": "2026-12-26T01:09:25+00:00",
-    "published_id": "18348194140273625"
+    "last_error": "recovered: found on the account already",
+    "updated_utc": "2026-12-26T01:40:04+00:00",
+    "published_id": "18348194140273625",
+    "permalink": "https://www.instagram.com/p/DhZI-kUDX1r/"
   },
   {
     "id": "2026-12-26-reels",
@@ -437,10 +438,11 @@
       "media/2026-12-26/reel/reel.mp4"
     ],
     "caption": "Leo, what's on your mind?\n\nLeo: your reading for today.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Skyward\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #leo",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": "",
-    "updated_utc": "2026-12-26T01:10:21+00:00",
-    "published_id": "17929436742453186"
+    "last_error": "recovered: found on the account already",
+    "updated_utc": "2026-12-26T01:40:05+00:00",
+    "published_id": "17929436742453186",
+    "permalink": "https://www.instagram.com/reel/DhZJAg0P_0C/"
   }
 ]
