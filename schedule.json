@@ -405,5 +405,38 @@
     "last_error": "",
     "updated_utc": "2026-12-25T08:39:48+00:00",
     "published_id": "18132146905904863"
+  },
+  {
+    "id": "2026-12-26-carousel",
+    "type": "carousel",
+    "when_utc": "2026-12-26T00:00:00Z",
+    "images": [
+      "media/2026-12-26/carousel/carousel_00_cover.jpg",
+      "media/2026-12-26/carousel/carousel_01_aries.jpg",
+      "media/2026-12-26/carousel/carousel_02_taurus.jpg",
+      "media/2026-12-26/carousel/carousel_03_gemini.jpg",
+      "media/2026-12-26/carousel/carousel_04_cancer.jpg",
+      "media/2026-12-26/carousel/carousel_05_leo_virgo.jpg",
+      "media/2026-12-26/carousel/carousel_06_libra_scorpio.jpg",
+      "media/2026-12-26/carousel/carousel_07_sagittarius_capricorn.jpg",
+      "media/2026-12-26/carousel/carousel_08_aquarius_pisces.jpg",
+      "media/2026-12-26/carousel/carousel_09_cta.jpg"
+    ],
+    "caption": "Your daily horoscope for Saturday, December 26 ✨\nMoon in Leo · Waning Gibbous\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
+  },
+  {
+    "id": "2026-12-26-reels",
+    "type": "reels",
+    "when_utc": "2026-12-26T00:00:00Z",
+    "images": [
+      "media/2026-12-26/reel/reel.mp4"
+    ],
+    "caption": "Leo, what's on your mind?\n\nLeo: your reading for today.\n\nWhich sign are you? Tell me below ✨\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Skyward\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #leo",
+    "status": "approved",
+    "attempts": 0,
+    "last_error": ""
   }
 ]
