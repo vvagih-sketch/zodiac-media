@@ -536,10 +536,11 @@
       "media/2026-12-29/carousel/carousel_09_cta.jpg"
     ],
     "caption": "Daily Astrology Forecast - 2026-12-29 ✨",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
     "last_error": "",
-    "updated_utc": "2026-12-29T00:00:00+00:00"
+    "updated_utc": "2026-12-29T01:52:37+00:00",
+    "published_id": "17980977408177022"
   },
   {
     "id": "2026-12-29-reels",
@@ -549,9 +550,10 @@
       "media/2026-12-29/reel/reel.mp4"
     ],
     "caption": "Daily Astrology Reel - 2026-12-29 ✨",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
     "last_error": "",
-    "updated_utc": "2026-12-29T00:00:00+00:00"
+    "updated_utc": "2026-12-29T01:53:42+00:00",
+    "published_id": "18172320193488241"
   }
 ]
