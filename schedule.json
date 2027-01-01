@@ -649,9 +649,11 @@
       "media/2027-01-01/carousel/carousel_09_cta.jpg"
     ],
     "caption": "Your daily horoscope for Friday, January 1 ✨\nMoon in Scorpio · Last Quarter\n\nSwipe to find your sign, then comment it for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\n#horoscope #dailyhoroscope #astrology #zodiac #zodiacsigns #horoscopetoday #astrologymemes",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2027-01-01T02:02:06+00:00",
+    "published_id": "18363757117175174"
   },
   {
     "id": "2027-01-01-reels",
@@ -661,8 +663,10 @@
       "media/2027-01-01/reel/reel.mp4"
     ],
     "caption": "Tag the sign that fits\n\nSend this to the sign it describes.\n\nComment your sign for a personal reading 💬\nSave this for later and send it to a friend who needs it.\n\nFor entertainment only.\n\nMusic: \"Passage of Time\" by Scott Buckley - https://www.scottbuckley.com.au/ - licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Edited: trimmed and faded.\n\n#horoscope #dailyhoroscope #astrology #zodiac #reels #aries #pisces",
-    "status": "approved",
+    "status": "published",
     "attempts": 0,
-    "last_error": ""
+    "last_error": "",
+    "updated_utc": "2027-01-01T02:02:57+00:00",
+    "published_id": "18324624505303760"
   }
 ]
